@@ -18,6 +18,10 @@ Song, S. G., Pitarka, A., and Somerville, P. (2009), Exploring Spatial Coherence
 
 ###  **References (related)**
 
+Bayless, J., and Abrahamson, N.A. (2018), Evaluation of the Interperiod Correlation of Ground Motion Simulations, Bull. Seismol. Soc. Am. 108, 6, 3,413-3,430.
+
+Stafford, P.J. (2017), Interfrequency Correlations among Fourier Spectral Ordinates and Implications for Stochastic Ground-Motion Simulaiton, Bull. Seismol. Soc. Am. 107, 6, 2,774-2,791.
+
 ###  **References (code)**
 
 [SCEC BBP](https://github.com/SCECcode/bbp)

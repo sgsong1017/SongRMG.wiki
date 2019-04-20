@@ -1,6 +1,6 @@
 # **Welcome to the SongRMG wiki!**
 
-###  **References**
+###  **References (main)**
 
 Lee, K., and Song, S. G. (2017), Stochastic Earthquake Rupture Modelling Using Nonparametric Co-regionalization, Pure and Applied Geophysics, 174, 3569-3587.
 
@@ -16,5 +16,8 @@ Song, S. G., and Somerville, P. (2010), Physics-Based Earthquake Source Characte
 
 Song, S. G., Pitarka, A., and Somerville, P. (2009), Exploring Spatial Coherence between Earthquake Source Parameters, Bull. Seismol. Soc. Am. 99, 2,564-2,571.
 
+###  **References (related)**
+
+###  **References (code)**
 
 [SCEC BBP](https://github.com/SCECcode/bbp)

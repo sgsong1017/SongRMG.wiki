@@ -2,9 +2,9 @@
 
 ###  **References (main)**
 
-Park, D., Song, S.G., and Rhie, J., (2020), Sensitivity analysis of near-source ground motions to pseudo-dynamic source models derived with 1-point and 2-point statistics of earthquake source parameters, J. Seismol, doi: 10.1007/s10950-020-09905-8.
+Park, D., Song, S.G., and Rhie, J., (2020), Sensitivity Analysis of Near-source Ground Motions to Pseudo-dynamic Source Models Derived with 1-point and 2-point Statistics of Earthquake Source Parameters, J. Seismol, doi: 10.1007/s10950-020-09905-8.
 
-Fayjaloun, R., Causse, M., Cornou, C., Voisin, C., and Song, S.G., (2019), Sensitivity of high-frequency ground motion to kinematic source parameters, Pure App. Geophy., doi: 10.1007/s00024-019-02195-3.
+Fayjaloun, R., Causse, M., Cornou, C., Voisin, C., and Song, S.G., (2019), Sensitivity of High-frequency Ground Motion to Kinematic Source Parameters, Pure App. Geophy., doi: 10.1007/s00024-019-02195-3.
 
 Lee, K., and Song, S. G. (2017), Stochastic Earthquake Rupture Modelling Using Nonparametric Co-regionalization, Pure and Applied Geophysics, 174, 3569-3587.
 
@@ -22,7 +22,7 @@ Song, S. G., Pitarka, A., and Somerville, P. (2009), Exploring Spatial Coherence
 
 ###  **References (related)**
 
-Bayless, J., and Abrahamson, N.A. (2019), An empirical model for the interfrequency correlation of epsilon for Fourier amplitude spectra, Bull. Seismol. Soc. Am. 109, 1,058-1,070.
+Bayless, J., and Abrahamson, N.A. (2019), An Empirical Model for the Interfrequency Correlation of Epsilon for Fourier Amplitude Spectra, Bull. Seismol. Soc. Am. 109, 1,058-1,070.
 
 Bayless, J., and Abrahamson, N.A. (2018), Evaluation of the Interperiod Correlation of Ground Motion Simulations, Bull. Seismol. Soc. Am. 108, 3,413-3,430.
 

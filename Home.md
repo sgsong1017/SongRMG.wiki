@@ -22,11 +22,20 @@ Song, S. G., Pitarka, A., and Somerville, P. (2009), Exploring Spatial Coherence
 
 ###  **References (related)**
 
+Bayless, J., and Abrahamson, N.A. (2019), Summary of the BA18 ground‐motion model for fourier amplitude spectra for crustal earthquakes in California, Bull. Seismol. Soc. Am. 109, 2088-2105.
+
 Bayless, J., and Abrahamson, N.A. (2019), An Empirical Model for the Interfrequency Correlation of Epsilon for Fourier Amplitude Spectra, Bull. Seismol. Soc. Am. 109, 1,058-1,070.
 
-Bayless, J., and Abrahamson, N.A. (2018), Evaluation of the Interperiod Correlation of Ground Motion Simulations, Bull. Seismol. Soc. Am. 108, 3,413-3,430.
+Bayless, J., and Abrahamson, N.A. (2018), Evaluation of the Interperiod Correlation of Ground Motion Simulations, Bull. Seismol. Soc. Am. 108, 3413-3430.
+
+Crempien, J.G.F., and Archuleta, R.J. (2017), Within-event and between-events ground motion variability from earthquake rupture scenarios, Pure Appl. Geophys. 174, 3451-3465.
 
 Stafford, P.J. (2017), Interfrequency Correlations among Fourier Spectral Ordinates and Implications for Stochastic Ground-Motion Simulaiton, Bull. Seismol. Soc. Am. 107, 2,774-2,791.
+
+Graves, R. W., and Pitarka, A. (2010), Broadband ground-motion simulation using a hybrid approach, Bull. Seismol. Soc. Am. 100, 2095-2123.
+
+Guatteri, M., Mai, P.M., and Beroza, G.C. (2004), A pseudo-dynamic approximation to dynamic rupture models for strong ground motion prediction, Bull. Seismol. Soc. Am. 94, 2051-2063.
+
 
 ###  **References (code)**
 

@@ -20,6 +20,7 @@ Song, S. G., and Somerville, P. (2010), Physics-Based Earthquake Source Characte
 
 Song, S. G., Pitarka, A., and Somerville, P. (2009), Exploring Spatial Coherence between Earthquake Source Parameters, Bull. Seismol. Soc. Am. 99, 2,564-2,571.
 
+
 ###  **References (related)**
 
 Bayless, J., and Abrahamson, N.A. (2019), Summary of the BA18 ground‐motion model for fourier amplitude spectra for crustal earthquakes in California, Bull. Seismol. Soc. Am. 109, 2088-2105.
@@ -43,6 +44,8 @@ Graves, R. W., and Pitarka, A. (2010), Broadband ground-motion simulation using 
 Guatteri, M., Mai, P.M., and Beroza, G.C. (2004), A pseudo-dynamic approximation to dynamic rupture models for strong ground motion prediction, Bull. Seismol. Soc. Am. 94, 2051-2063.
 
 
+
 ###  **References (code)**
 
 [SCEC BBP](https://github.com/SCECcode/bbp)
+

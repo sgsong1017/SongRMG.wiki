@@ -32,6 +32,12 @@ Crempien, J.G.F., and Archuleta, R.J. (2017), Within-event and between-events gr
 
 Stafford, P.J. (2017), Interfrequency Correlations among Fourier Spectral Ordinates and Implications for Stochastic Ground-Motion Simulaiton, Bull. Seismol. Soc. Am. 107, 2,774-2,791.
 
+Goulet, C.A., Abrahamson, N.A., Somerville, P.G., and Wooddell, K.E., (2015), The SCEC broadband platform validation exercise: methodology for code validation in the context of seismic-hazard analyses, Seismol. Res. Lett. 86, 17-26.
+
+Maechling, P. J., Silva, F., Callaghan, S., and Jordan, T.H., (2015), SCEC broadband platform: system architecture and software implementation, Seismol. Res. Lett. 86, 27-38.
+
+Schmedes, J., Archuleta, R.J., and Lavallée, D. (2013), A kinematic rupture model generator incorporating spatial interdependency of earthquake source parameters, Geophys. J. Int. 192, 1116-1131.
+
 Graves, R. W., and Pitarka, A. (2010), Broadband ground-motion simulation using a hybrid approach, Bull. Seismol. Soc. Am. 100, 2095-2123.
 
 Guatteri, M., Mai, P.M., and Beroza, G.C. (2004), A pseudo-dynamic approximation to dynamic rupture models for strong ground motion prediction, Bull. Seismol. Soc. Am. 94, 2051-2063.

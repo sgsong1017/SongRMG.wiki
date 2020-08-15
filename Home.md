@@ -31,6 +31,8 @@ Bayless, J., and Abrahamson, N.A. (2018), Evaluation of the Interperiod Correlat
 
 Crempien, J.G.F., and Archuleta, R.J. (2017), Within-event and between-events ground motion variability from earthquake rupture scenarios, Pure Appl. Geophys. 174, 3451-3465.
 
+Pitarka, A., Graves, R., Irikura, K., Miyake, H., and Rodgers, A. (2017), Performance of Irikura recipe rupture model generator in earthquake ground motion simulations with Graves and Pitarka hybrid approach, Pure Appl. Geophys. 174, 3537–3555.
+
 Stafford, P.J. (2017), Interfrequency Correlations among Fourier Spectral Ordinates and Implications for Stochastic Ground-Motion Simulaiton, Bull. Seismol. Soc. Am. 107, 2,774-2,791.
 
 Goulet, C.A., Abrahamson, N.A., Somerville, P.G., and Wooddell, K.E., (2015), The SCEC broadband platform validation exercise: methodology for code validation in the context of seismic-hazard analyses, Seismol. Res. Lett. 86, 17-26.

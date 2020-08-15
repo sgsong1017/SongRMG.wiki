@@ -33,11 +33,15 @@ Crempien, J.G.F., and Archuleta, R.J. (2017), Within-event and between-events gr
 
 Pitarka, A., Graves, R., Irikura, K., Miyake, H., and Rodgers, A. (2017), Performance of Irikura recipe rupture model generator in earthquake ground motion simulations with Graves and Pitarka hybrid approach, Pure Appl. Geophys. 174, 3537–3555.
 
-Stafford, P.J. (2017), Interfrequency Correlations among Fourier Spectral Ordinates and Implications for Stochastic Ground-Motion Simulaiton, Bull. Seismol. Soc. Am. 107, 2,774-2,791.
+Stafford, P.J. (2017), Interfrequency Correlations among Fourier Spectral Ordinates and Implications for Stochastic Ground-Motion Simulation, Bull. Seismol. Soc. Am. 107, 2,774-2,791.
 
-Goulet, C.A., Abrahamson, N.A., Somerville, P.G., and Wooddell, K.E., (2015), The SCEC broadband platform validation exercise: methodology for code validation in the context of seismic-hazard analyses, Seismol. Res. Lett. 86, 17-26.
+Graves, R., and Pitarka, A. (2015), Refinements to the Graves and Pitarka (2010) Broadband Ground‐Motion Simulation Method, Seismol. Res. Lett. 86, 75-80.
+
+Crempien, J.G.F., and Archuleta, R.J. (2015), UCSB Method for Simulation of Broadband Ground Motion from Kinematic Earthquake Sources, Seismol. Res. Lett. 86, 61-67.
 
 Maechling, P.J., Silva, F., Callaghan, S., and Jordan, T.H., (2015), SCEC broadband platform: system architecture and software implementation, Seismol. Res. Lett. 86, 27-38.
+
+Goulet, C.A., Abrahamson, N.A., Somerville, P.G., and Wooddell, K.E., (2015), The SCEC broadband platform validation exercise: methodology for code validation in the context of seismic-hazard analyses, Seismol. Res. Lett. 86, 17-26.
 
 Schmedes, J., Archuleta, R.J., and Lavallée, D. (2013), A kinematic rupture model generator incorporating spatial interdependency of earthquake source parameters, Geophys. J. Int. 192, 1116-1131.
 

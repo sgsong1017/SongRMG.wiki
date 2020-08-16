@@ -18,7 +18,7 @@ Song, S.G., and Dalguer, L.A. (2013), Importance of 1-Point Statistics in Earthq
 
 Song, S.G., and Somerville, P. (2010), Physics-Based Earthquake Source Characterization and Modeling with Geostatistics, Bull. Seismol. Soc. Am. 100, 482–496.
 
-Song, G., Pitarka, A., and Somerville, P. (2009), Exploring Spatial Coherence between Earthquake Source Parameters, Bull. Seismol. Soc. Am. 99, 2,564-2,571.
+Song, S.G., Pitarka, A., and Somerville, P. (2009), Exploring Spatial Coherence between Earthquake Source Parameters, Bull. Seismol. Soc. Am. 99, 2,564-2,571.
 
 
 ###  **References (related)**

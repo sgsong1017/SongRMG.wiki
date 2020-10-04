@@ -2,6 +2,8 @@
 
 ###  **References (main)**
 
+Song, S.G., Causse, M., and Bayless, J., (2020), Sensitivity Analysis of the Interfrequency Correlation of Synthetic Ground Motions to Pseudodynamic Source Models, Seismol. Res. Lett., doi: 10.1785/0220200181.
+
 Park, D., Song, S.G., and Rhie, J., (2020), Sensitivity Analysis of Near-source Ground Motions to Pseudo-dynamic Source Models Derived with 1-point and 2-point Statistics of Earthquake Source Parameters, J. Seismol, doi: 10.1007/s10950-020-09905-8.
 
 Fayjaloun, R., Causse, M., Cornou, C., Voisin, C., and Song, S.G., (2019), Sensitivity of High-frequency Ground Motion to Kinematic Source Parameters, Pure App. Geophy., doi: 10.1007/s00024-019-02195-3.

@@ -2,13 +2,13 @@
 
 ###  **References (main)**
 
-Song, S.G., Causse, M., and Bayless, J., (2020), Sensitivity Analysis of the Interfrequency Correlation of Synthetic Ground Motions to Pseudodynamic Source Models, Seismol. Res. Lett., doi: 10.1785/0220200181.
+Song, S.G., Causse, M., and Bayless, J., (2020), Sensitivity Analysis of the Interfrequency Correlation of Synthetic Ground Motions to Pseudodynamic Source Models, Seismol. Res. Lett. doi: 10.1785/0220200181.
 
-Park, D., Song, S.G., and Rhie, J., (2020), Sensitivity Analysis of Near-source Ground Motions to Pseudo-dynamic Source Models Derived with 1-point and 2-point Statistics of Earthquake Source Parameters, J. Seismol, doi: 10.1007/s10950-020-09905-8.
+Park, D., Song, S.G., and Rhie, J., (2020), Sensitivity Analysis of Near-source Ground Motions to Pseudo-dynamic Source Models Derived with 1-point and 2-point Statistics of Earthquake Source Parameters, J. Seismol. doi: 10.1007/s10950-020-09905-8.
 
-Fayjaloun, R., Causse, M., Cornou, C., Voisin, C., and Song, S.G., (2019), Sensitivity of High-frequency Ground Motion to Kinematic Source Parameters, Pure App. Geophy., doi: 10.1007/s00024-019-02195-3.
+Fayjaloun, R., Causse, M., Cornou, C., Voisin, C., and Song, S.G., (2019), Sensitivity of High-frequency Ground Motion to Kinematic Source Parameters, Pure App. Geophys. doi: 10.1007/s00024-019-02195-3.
 
-Lee, K., and Song, S.G. (2017), Stochastic Earthquake Rupture Modelling Using Nonparametric Co-regionalization, Pure and Applied Geophysics, 174, 3,569-3,587.
+Lee, K., and Song, S.G. (2017), Stochastic Earthquake Rupture Modelling Using Nonparametric Co-regionalization, Pure App. Geophys. 174, 3,569-3,587.
 
 Song, S.G. (2016), Developing a Generalized Pseudo-Dynamic Source Model of Mw 6.5-7.0 to Simulate Strong Ground Motions, Geophys. J. Int. 204, 1,254–1,265.
 

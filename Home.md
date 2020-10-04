@@ -1,5 +1,10 @@
 # **Welcome to the SongRMG wiki!**
 
+## Concept behind SongRMG
+
+![Consistency](https://github.com/sgsong1017/SongRMG/blob/master/image_song.png)
+
+
 ###  **References (main)**
 
 Song, S.G., Causse, M., and Bayless, J. (2020), Sensitivity Analysis of the Interfrequency Correlation of Synthetic Ground Motions to Pseudodynamic Source Models, Seismol. Res. Lett. doi: 10.1785/0220200181.

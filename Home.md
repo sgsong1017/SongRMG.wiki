@@ -2,11 +2,11 @@
 
 ###  **References (main)**
 
-Song, S.G., Causse, M., and Bayless, J., (2020), Sensitivity Analysis of the Interfrequency Correlation of Synthetic Ground Motions to Pseudodynamic Source Models, Seismol. Res. Lett. doi: 10.1785/0220200181.
+Song, S.G., Causse, M., and Bayless, J. (2020), Sensitivity Analysis of the Interfrequency Correlation of Synthetic Ground Motions to Pseudodynamic Source Models, Seismol. Res. Lett. doi: 10.1785/0220200181.
 
-Park, D., Song, S.G., and Rhie, J., (2020), Sensitivity Analysis of Near-source Ground Motions to Pseudo-dynamic Source Models Derived with 1-point and 2-point Statistics of Earthquake Source Parameters, J. Seismol. doi: 10.1007/s10950-020-09905-8.
+Park, D., Song, S.G., and Rhie, J. (2020), Sensitivity Analysis of Near-source Ground Motions to Pseudo-dynamic Source Models Derived with 1-point and 2-point Statistics of Earthquake Source Parameters, J. Seismol. doi: 10.1007/s10950-020-09905-8.
 
-Fayjaloun, R., Causse, M., Cornou, C., Voisin, C., and Song, S.G., (2019), Sensitivity of High-frequency Ground Motion to Kinematic Source Parameters, Pure App. Geophys. doi: 10.1007/s00024-019-02195-3.
+Fayjaloun, R., Causse, M., Cornou, C., Voisin, C., and Song, S.G. (2019), Sensitivity of High-frequency Ground Motion to Kinematic Source Parameters, Pure App. Geophys. doi: 10.1007/s00024-019-02195-3.
 
 Lee, K., and Song, S.G. (2017), Stochastic Earthquake Rupture Modelling Using Nonparametric Co-regionalization, Pure App. Geophys. 174, 3,569-3,587.
 
@@ -41,9 +41,9 @@ Graves, R., and Pitarka, A. (2015), Refinements to the Graves and Pitarka (2010)
 
 Crempien, J.G.F., and Archuleta, R.J. (2015), UCSB Method for Simulation of Broadband Ground Motion from Kinematic Earthquake Sources, Seismol. Res. Lett. 86, 61-67.
 
-Maechling, P.J., Silva, F., Callaghan, S., and Jordan, T.H., (2015), SCEC broadband platform: system architecture and software implementation, Seismol. Res. Lett. 86, 27-38.
+Maechling, P.J., Silva, F., Callaghan, S., and Jordan, T.H. (2015), SCEC broadband platform: system architecture and software implementation, Seismol. Res. Lett. 86, 27-38.
 
-Goulet, C.A., Abrahamson, N.A., Somerville, P.G., and Wooddell, K.E., (2015), The SCEC broadband platform validation exercise: methodology for code validation in the context of seismic-hazard analyses, Seismol. Res. Lett. 86, 17-26.
+Goulet, C.A., Abrahamson, N.A., Somerville, P.G., and Wooddell, K.E. (2015), The SCEC broadband platform validation exercise: methodology for code validation in the context of seismic-hazard analyses, Seismol. Res. Lett. 86, 17-26.
 
 Schmedes, J., Archuleta, R.J., and Lavallée, D. (2013), A kinematic rupture model generator incorporating spatial interdependency of earthquake source parameters, Geophys. J. Int. 192, 1116-1131.
 

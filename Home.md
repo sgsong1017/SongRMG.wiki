@@ -59,7 +59,3 @@ Guatteri, M., Mai, P.M., and Beroza, G.C. (2004), A pseudo-dynamic approximation
 
 [SCEC BBP](https://github.com/SCECcode/bbp)
 
-###  **Acknowledgements**
-
-Many thanks to many collaborators for helping me to develop this code: Greg Beroza, Patti Guatteri, Paul Somerville, Arben Pitarka, Rob Graves,
-Luis Dalguer, Martin Mai, Mathieu Causse, Rosemary Fayjaloun, Kyungbook Lee, Donghee Park, and many others!

@@ -2,6 +2,8 @@
 
 ###  **References (main)**
 
+Lee, J., Song, J.-H., Kim, S., Rhie, J., and Song, S.G. (2022), Three-dimensional seismic-wave propagation simulations in the southern Korean Peninsula using pseudodynamic rupture models, Bull. Seismol. Soc. Am. 112, 939-960.
+
 Song, S.G., Causse, M., and Bayless, J. (2020), Sensitivity Analysis of the Interfrequency Correlation of Synthetic Ground Motions to Pseudodynamic Source Models, Seismol. Res. Lett. doi: 10.1785/0220200181.
 
 Park, D., Song, S.G., and Rhie, J. (2020), Sensitivity Analysis of Near-source Ground Motions to Pseudo-dynamic Source Models Derived with 1-point and 2-point Statistics of Earthquake Source Parameters, J. Seismol. doi: 10.1007/s10950-020-09905-8.
